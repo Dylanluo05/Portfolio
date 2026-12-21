@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=8" />
   <script>document.documentElement.classList.replace("no-js", "js");</script>
 </head>
 <body>
@@ -56,76 +56,199 @@
       <div class="section__main">
         <h3 class="headline reveal">Where I’ve<br /><span class="muted">built things.</span></h3>
 
-        <div class="rows">
-          <details class="row reveal" open>
-            <summary>
-              <span class="row__name"><b>Lawrence Berkeley National Laboratory</b><small class="muted">Software Engineering Intern · <span data-since="2025-02">Present</span></small></span>
-              <span class="row__when">Feb 2025 — Present</span>
-              <span class="row__toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="row__body">
-              <div class="stats">
-                <div class="c-blue"><b data-count="100">100</b><span>+</span><p>E2E specs gating releases</p></div>
-                <div class="c-violet"><b data-count="16">16</b><p>feature areas covered</p></div>
-                <div class="c-orange"><b data-count="5">5</b><span>+</span><p>portal modules, one component</p></div>
-              </div>
-              <ul>
-                <li>Agentic E2E test framework for SENSE-O, shipped as a Claude Code plugin</li>
-                <li>Audit Record service and React audit table</li>
-                <li>Network topology visualizer and Service Profile Catalog</li>
-              </ul>
-              <p class="chips"><span>React</span><span>Java</span><span>TypeScript</span><span>Playwright</span><span>MCP</span><span>JAX-RS</span></p>
-            </div>
-          </details>
-
-          <details class="row reveal">
-            <summary>
-              <span class="row__name"><b>Fudan University</b><small class="muted">Research Intern · 5 mos</small></span>
-              <span class="row__when">Jun — Oct 2022</span>
-              <span class="row__toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="row__body">
-              <ul>
-                <li>Image transmission through multimode fiber, calibrated with Hadamard matrices</li>
-                <li>Reconstruction pipeline from raw fiber output to readable images</li>
-              </ul>
-              <p class="chips"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>SciPy</span></p>
-            </div>
-          </details>
-
-          <details class="row reveal">
-            <summary>
-              <span class="row__name"><b>OSU AI Club</b><small class="muted">Technology Committee · 1 yr 10 mos</small></span>
-              <span class="row__when">Aug 2023 — May 2025</span>
-              <span class="row__toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="row__body">
-              <div class="stats">
-                <div class="c-green"><b data-count="200">200</b><span>+</span><p>Hack AI attendees supported</p></div>
-              </div>
-              <ul>
-                <li>Rebuilt the club website in React</li>
-                <li>Facial-recognition model via transfer learning</li>
-              </ul>
-              <p class="chips"><span>React</span><span>PyTorch</span><span>Hugging Face</span></p>
-            </div>
-          </details>
-
-          <details class="row reveal">
-            <summary>
-              <span class="row__name"><b>CyberPatriot</b><small class="muted">Senior Competitor, Windows Lead · 6 yrs</small></span>
-              <span class="row__when">2017 — 2023</span>
-              <span class="row__toggle" aria-hidden="true"></span>
-            </summary>
-            <div class="row__body">
-              <div class="stats">
-                <div class="c-blue"><b>Top 5%</b><p>of 2,000+ teams, every year</p></div>
-                <div class="c-orange"><b data-count="4">4</b><span>×</span><p>national semifinalist</p></div>
-              </div>
-              <p class="chips"><span>Windows</span><span>Linux</span><span>PowerShell</span><span>Networking</span></p>
-            </div>
-          </details>
+        <!-- Timeline -->
+        <div class="tl reveal" aria-label="Timeline of roles">
+          <div class="tl__axis"><span>2017</span><span>2019</span><span>2021</span><span>2023</span><span>2025</span><span>2027</span></div>
+          <div class="tl__row"><span class="tl__label">Berkeley Lab</span><span class="tl__track"><i class="tl__bar c-blue tl__bar--now" style="--s:2025.08;--e:2026.97"></i></span></div>
+          <div class="tl__row"><span class="tl__label">Ohio State</span><span class="tl__track"><i class="tl__bar tl__bar--edu" style="--s:2023.62;--e:2027"></i></span></div>
+          <div class="tl__row"><span class="tl__label">OSU AI Club</span><span class="tl__track"><i class="tl__bar c-green" style="--s:2023.62;--e:2025.4"></i></span></div>
+          <div class="tl__row"><span class="tl__label">Fudan</span><span class="tl__track"><i class="tl__bar c-violet" style="--s:2022.42;--e:2022.8"></i></span></div>
+          <div class="tl__row"><span class="tl__label">CyberPatriot</span><span class="tl__track"><i class="tl__bar c-orange" style="--s:2017.45;--e:2023.3"></i></span></div>
         </div>
+
+        <!-- Berkeley Lab -->
+        <article class="xp reveal">
+          <header class="xp__head">
+            <div>
+              <span class="xp__kicker"><i class="dot"></i>Current role</span>
+              <h4>Lawrence Berkeley National Laboratory</h4>
+              <p>Software Engineering Intern · Berkeley, CA</p>
+            </div>
+            <p class="xp__when">Feb 2025 – Present<br /><span data-since="2025-02">Present</span></p>
+          </header>
+          <div class="xp__grid">
+            <div class="xp__body">
+              <p class="xp__summary">Full-stack and test automation for <b>SENSE-O</b>, a research-network orchestration portal.</p>
+              <div class="xp__stats">
+                <div class="s-blue"><b data-count="100">100</b><span>+</span><p>E2E specs</p></div>
+                <div class="s-violet"><b data-count="16">16</b><p>feature areas</p></div>
+                <div class="s-orange"><b data-count="6">6</b><p>APIs made spec-driven</p></div>
+                <div class="s-green"><b data-count="5">5</b><span>+</span><p>modules reuse my component</p></div>
+              </div>
+              <ul class="xp__list">
+                <li><b>Agentic E2E framework</b> that gates releases; maps code changes to affected tests. Claude Code plugin.</li>
+                <li><b>Audit Record service</b> (JPA, JAX-RS) with a filterable React table and CSV export.</li>
+                <li><b>Network Manager</b>: autosave, fuzzy search, picture-in-picture, JSON import/export.</li>
+                <li><b>Service Profile Catalog</b> for 100+ profiles per user, plus a shared User Management component.</li>
+              </ul>
+              <p class="xp__tags">Java · JAX-RS · React · TypeScript · Playwright · MCP · Keycloak</p>
+            </div>
+            <figure class="xp__viz">
+              <svg viewBox="0 0 360 250" aria-hidden="true">
+                <g font-family="JetBrains Mono, monospace" font-size="9.5">
+                  <text x="12" y="24" fill="#8a877f" letter-spacing=".04em">1 · TEST THE UI, VERIFY THE API</text>
+                  <g class="ws-flow" fill="none" stroke="#2b59ff" stroke-width="1.4" stroke-dasharray="3 4">
+                    <path d="M180 62 V76"/><path d="M180 108 V122"/><path d="M180 154 V168"/>
+                  </g>
+                  <rect x="110" y="34" width="140" height="28" rx="6" fill="#161616"/><text x="180" y="52" text-anchor="middle" fill="#fff">Claude Code agent</text>
+                  <rect x="110" y="76" width="140" height="32" rx="6" fill="#fff" stroke="#c9d3ff"/><text x="180" y="90" text-anchor="middle" fill="#1b3bb8">Playwright MCP</text><text x="180" y="102" text-anchor="middle" fill="#8a877f" font-size="8">OAuth2 login</text>
+                  <rect x="110" y="122" width="140" height="32" rx="6" fill="#fff" stroke="#c9d3ff"/><text x="180" y="136" text-anchor="middle" fill="#161616">SENSE-O UI</text><text x="180" y="148" text-anchor="middle" fill="#8a877f" font-size="8">real UI flows</text>
+                  <rect x="110" y="168" width="140" height="28" rx="6" fill="#e3f5ea"/><text x="180" y="186" text-anchor="middle" fill="#08744a">REST re-verify ✓</text>
+                  <text x="12" y="222" fill="#8a877f" letter-spacing=".04em">2 · WHAT A CHANGE BREAKS</text>
+                  <g font-size="8.5">
+                    <rect x="12" y="230" width="52" height="16" rx="4" fill="#fff" stroke="#e4e2dc"/><text x="38" y="241" text-anchor="middle" fill="#4a4842">JAX-RS</text>
+                    <rect x="68" y="230" width="56" height="16" rx="4" fill="#fff" stroke="#e4e2dc"/><text x="96" y="241" text-anchor="middle" fill="#4a4842">OpenAPI</text>
+                    <rect x="128" y="230" width="48" height="16" rx="4" fill="#fff" stroke="#e4e2dc"/><text x="152" y="241" text-anchor="middle" fill="#4a4842">React</text>
+                    <text x="186" y="241" fill="#8a877f">→</text>
+                    <rect x="200" y="230" width="66" height="16" rx="4" fill="#efeaff"/><text x="233" y="241" text-anchor="middle" fill="#4b33c9">100+ tests</text>
+                    <text x="272" y="241" fill="#8a877f">→</text>
+                    <rect x="286" y="230" width="64" height="16" rx="4" fill="#161616"/><text x="318" y="241" text-anchor="middle" fill="#fff">approve</text>
+                  </g>
+                </g>
+              </svg>
+              <figcaption>The release-gating test pipeline.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Fudan -->
+        <article class="xp reveal">
+          <header class="xp__head">
+            <div>
+              <h4>Fudan University</h4>
+              <p>Research Intern · Shanghai, China</p>
+            </div>
+            <p class="xp__when">Jun – Oct 2022<br /><span>5 mos</span></p>
+          </header>
+          <div class="xp__grid">
+            <div class="xp__body">
+              <p class="xp__summary">Graduate-level research with PhD faculty on imaging through <b>multimode optical fiber</b>.</p>
+              <ul class="xp__list">
+                <li><b>Calibration</b> and error correction with Hadamard matrices.</li>
+                <li><b>Reconstruction pipeline</b> from raw fiber output to readable images.</li><li><b>Published</b> internally.</li>
+              </ul>
+              <p class="xp__tags">Python · NumPy · SciPy · OpenCV</p>
+            </div>
+            <figure class="xp__viz">
+              <div class="fviz" aria-hidden="true">
+                <div><canvas class="fviz-in" width="12" height="12"></canvas><span>Input</span></div>
+                <i>→</i>
+                <div><canvas class="fviz-sp" width="24" height="24"></canvas><span>Through fiber</span></div>
+                <i>→</i>
+                <div><canvas class="fviz-out" width="12" height="12"></canvas><span>Reconstructed</span></div>
+              </div>
+              <figcaption>Image in, speckle out, recovered. Try it in Projects.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- OSU AI Club -->
+        <article class="xp reveal">
+          <header class="xp__head">
+            <div>
+              <h4>OSU AI Club</h4>
+              <p>Technology Committee · Columbus, OH</p>
+            </div>
+            <p class="xp__when">Aug 2023 – May 2025<br /><span>1 yr 10 mos</span></p>
+          </header>
+          <div class="xp__grid">
+            <div class="xp__body">
+              <div class="xp__stats xp__stats--one">
+                <div class="s-green"><b data-count="200">200</b><span>+</span><p>Hack AI attendees; I set up the infra</p></div>
+              </div>
+              <ul class="xp__list">
+                <li><b>Rebuilt the club site</b> in React; better SEO and Core Web Vitals.</li>
+                <li><b>Facial-recognition model</b> via transfer learning.</li>
+                <li><b>Ran showcases</b> and committee meetings.</li>
+              </ul>
+              <p class="xp__tags">React · PyTorch · Hugging Face · TensorFlow</p>
+            </div>
+            <figure class="xp__viz">
+              <svg viewBox="0 0 360 200" aria-hidden="true">
+                <defs><pattern id="ai-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="6" fill="#d9d6ce"/></pattern></defs>
+                <g font-family="JetBrains Mono, monospace" font-size="9">
+                  <g transform="translate(14 46)">
+                    <rect width="54" height="66" rx="6" fill="#fff" stroke="#e4e2dc"/>
+                    <circle cx="27" cy="28" r="12" fill="#e6dccd"/><path d="M9 62 C11 46 43 46 45 62 Z" fill="#e6dccd"/>
+                    <rect x="8" y="12" width="38" height="36" fill="none" stroke="#0f9d63" stroke-width="1.3" stroke-dasharray="3 2"/>
+                  </g>
+                  <text x="41" y="130" text-anchor="middle" fill="#8a877f">face</text>
+                  <path d="M74 79 H92" stroke="#8a877f"/>
+                  <g transform="translate(96 30)">
+                    <rect x="0" y="10" width="22" height="80" rx="3" fill="url(#ai-hatch)" stroke="#c8c4ba"/>
+                    <rect x="28" y="18" width="22" height="64" rx="3" fill="url(#ai-hatch)" stroke="#c8c4ba"/>
+                    <rect x="56" y="26" width="22" height="48" rx="3" fill="url(#ai-hatch)" stroke="#c8c4ba"/>
+                    <text x="39" y="110" text-anchor="middle" fill="#8a877f">pretrained</text>
+                    <text x="39" y="122" text-anchor="middle" fill="#8a877f">backbone (frozen)</text>
+                  </g>
+                  <path d="M178 79 H196" stroke="#8a877f"/>
+                  <g transform="translate(200 46)">
+                    <rect width="26" height="66" rx="3" fill="#0f9d63"/>
+                    <rect x="32" y="12" width="20" height="42" rx="3" fill="#3ad08f"/>
+                    <text x="26" y="84" text-anchor="middle" fill="#08744a">fine-tuned</text>
+                    <text x="26" y="96" text-anchor="middle" fill="#08744a">head</text>
+                  </g>
+                  <path d="M256 79 H274" stroke="#8a877f"/>
+                  <g transform="translate(278 52)">
+                    <rect width="70" height="18" rx="4" fill="#d6f1e2"/><text x="8" y="12.5" fill="#08744a">match ✓</text>
+                    <rect y="24" width="70" height="18" rx="4" fill="#f3f1ec"/><text x="8" y="36.5" fill="#8a877f">other</text>
+                    <rect y="48" width="70" height="18" rx="4" fill="#f3f1ec"/><text x="8" y="60.5" fill="#8a877f">other</text>
+                  </g>
+                  <text x="14" y="180" fill="#8a877f" letter-spacing=".04em">PYTORCH · HUGGING FACE · TF DATASETS</text>
+                </g>
+              </svg>
+              <figcaption>Frozen backbone, fine-tuned head.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- CyberPatriot -->
+        <article class="xp reveal">
+          <header class="xp__head">
+            <div>
+              <h4>CyberPatriot</h4>
+              <p>Senior Competitor, Windows Lead · San Diego, CA</p>
+            </div>
+            <p class="xp__when">2017 – 2023<br /><span>6 yrs</span></p>
+          </header>
+          <div class="xp__grid">
+            <div class="xp__body">
+              <div class="xp__stats xp__stats--two">
+                <div class="s-orange"><b>Top 5%</b><p>of 2,000+ teams, yearly</p></div>
+                <div class="s-blue"><b data-count="4">4</b><span>×</span><p>national semifinalist</p></div>
+              </div>
+              <ul class="xp__list">
+                <li><b>Led Windows hardening</b>: Group Policy, firewall, scripted patching.</li>
+                <li><b>Hunted backdoors</b> and persistence; audited Linux users and services.</li>
+                <li><b>Mentored juniors</b> in threat modeling and incident response.</li>
+              </ul>
+              <p class="xp__tags">Windows · Linux · PowerShell · Bash</p>
+            </div>
+            <figure class="xp__viz">
+              <div class="term" aria-hidden="true">
+                <div class="term__bar"><i></i><i></i><i></i><span>PS C:\&gt; harden.ps1</span></div>
+                <ol>
+                  <li><code>gpupdate /force</code><span>policy</span></li>
+                  <li><code>Set-NetFirewallProfile -Enabled True</code><span>firewall</span></li>
+                  <li><code>Get-LocalUser | Where Enabled</code><span>users</span></li>
+                  <li><code>Get-ScheduledTask | ? State -eq Ready</code><span>persistence</span></li>
+                  <li><code>Install-WindowsUpdate -AcceptAll</code><span>patching</span></li>
+                </ol>
+              </div>
+              <figcaption>A typical hardening pass.</figcaption>
+            </figure>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -691,6 +814,6 @@
     <p class="wordmark" aria-hidden="true">DYLAN LUO<span>.</span></p>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=8" defer></script>
 </body>
 </html>

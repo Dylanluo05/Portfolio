@@ -696,3 +696,23 @@ void main(){
   tick();
   setInterval(tick, 15000);
 })();
+
+/* ------------------------------------------------------------------
+   Experience: Fudan mini diagram (input → speckle → reconstruction)
+------------------------------------------------------------------- */
+(() => {
+  const cin = document.querySelector(".fviz-in"), csp = document.querySelector(".fviz-sp"), cout = document.querySelector(".fviz-out");
+  if (!cin) return;
+  const D = ["............", "..#######...", "..##....##..", "..##.....##.", "..##.....##.", "..##.....##.", "..##.....##.", "..##.....##.", "..##....##..", "..#######...", "............", "............"];
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const paint = (c, n, f) => {
+    const ctx = c.getContext("2d"), img = ctx.createImageData(n, n);
+    for (let i = 0; i < n * n; i++) { const [r, g, b] = f(i); img.data.set([r, g, b, 255], i * 4); }
+    ctx.putImageData(img, 0, 0);
+  };
+  const ink = (v) => [Math.round(255 - v * 228), Math.round(255 - v * 196), Math.round(255 - v * 71)];
+  paint(cin, 12, (i) => ink(D[Math.floor(i / 12)][i % 12] === "#" ? 1 : 0));
+  paint(csp, 24, () => { const v = Math.pow(rnd(), 2.2); return [Math.round(10 + v * 200), Math.round(16 + v * 220), Math.round(52 + v * 203)]; });
+  paint(cout, 12, (i) => { const on = D[Math.floor(i / 12)][i % 12] === "#"; return ink(Math.max(0, Math.min(1, (on ? 0.85 : 0.04) + (rnd() - 0.5) * 0.3))); });
+})();
