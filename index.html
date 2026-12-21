@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dylan Luo — Software Engineer</title>
+  <meta name="description" content="Dylan Luo is a software engineer studying Computer Science & Engineering at Ohio State, building full-stack products and agentic AI tooling." />
+  <meta property="og:title" content="Dylan Luo — Software Engineer" />
+  <meta property="og:description" content="Full-stack products and agentic AI tooling." />
+  <meta name="theme-color" content="#F1EFEC" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='50%25' y='56%25' font-family='Helvetica,Arial' font-weight='600' font-size='30' fill='%23F1EFEC' text-anchor='middle' dominant-baseline='middle'%3EDL%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Corner-anchored header -->
+  <header class="topbar">
+    <a href="#top" class="topbar__name">Dylan Luo</a>
+    <p class="topbar__role">Software engineer<span class="muted"> — Agentic tools &amp; full-stack products</span></p>
+    <nav class="topbar__nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <h1 class="hero__title reveal">
+        <span>Dylan Luo</span>
+        <span class="muted">builds web products</span>
+        <span class="muted">and agentic AI tools.</span>
+      </h1>
+      <div class="hero__meta reveal">
+        <p>
+          Computer Science &amp; Engineering at Ohio State (AI specialization, business minor).
+          Currently interning at Lawrence Berkeley National Laboratory, on research-network
+          orchestration software and AI-driven end-to-end testing.
+        </p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to 2027 new-grad roles</p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <h2 class="label">Experience</h2>
+        <span class="label muted">2017 — Present</span>
+      </div>
+
+      <div class="rows">
+        <details class="row reveal" open>
+          <summary>
+            <span class="row__idx">01</span>
+            <span class="row__title">Lawrence Berkeley National Laboratory</span>
+            <span class="row__role">Software Engineering Intern</span>
+            <span class="row__where">Berkeley, CA</span>
+            <span class="row__when">Feb 2025 — Present</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__body">
+            <ul>
+              <li>Engineered an <strong>agentic AI end-to-end framework for SENSE-O</strong> (Playwright MCP, TypeScript, Keycloak OAuth2) used to validate official releases: 100+ specs across 16 feature areas that drive the real UI, then re-verify the backend, surfacing frontend null-handling bugs.</li>
+              <li>Added change-impact tracking that maps Java/JAX-RS routes, OpenAPI specs and React components to 100+ tests, with a human-approval gate, and packaged the whole workflow as a Claude Code plugin.</li>
+              <li>Built a global <strong>Audit Record service</strong> (JPA, JAX-RS) tracking instance lifecycle events, with a React audit table: multi-filter chips, saved presets, date ranges and CSV export. Moved the OpenAPI spec and JAX-RS layer for 6 core resources to a spec-driven workflow.</li>
+              <li>Upgraded the <strong>Visualization Network Manager</strong> with autosaved graph state, fuzzy node search, picture-in-picture views, ghost nodes and JSON import/export across multi-layer topologies.</li>
+              <li>Architected the <strong>Service Profile Catalog</strong> (100+ profiles per user) with folders, tagging, search and REST APIs, plus a reusable User Management component used in 5+ portal modules.</li>
+            </ul>
+            <p class="chips"><span>React</span><span>Java</span><span>TypeScript</span><span>Playwright</span><span>MCP</span><span>JAX-RS</span><span>CI/CD</span></p>
+          </div>
+        </details>
+
+        <details class="row reveal">
+          <summary>
+            <span class="row__idx">02</span>
+            <span class="row__title">Fudan University</span>
+            <span class="row__role">Research Intern</span>
+            <span class="row__where">Shanghai, China</span>
+            <span class="row__when">Jun — Oct 2022</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__body">
+            <ul>
+              <li>Developed a high-accuracy <strong>multimode fiber image transmission</strong> program alongside PhD researchers, applying linear-algebra models (Hadamard matrices) for fiber calibration and error correction; findings were published internally.</li>
+              <li>Built a NumPy / SciPy / OpenCV pipeline that turns raw fiber output into readable images, with preprocessing, visualization and validation that the reconstruction worked.</li>
+            </ul>
+            <p class="chips"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>SciPy</span><span>Linear algebra</span></p>
+            <p><a class="link" href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener">View repository ↗</a></p>
+          </div>
+        </details>
+
+        <details class="row reveal">
+          <summary>
+            <span class="row__idx">03</span>
+            <span class="row__title">OSU AI Club</span>
+            <span class="row__role">Technology Committee</span>
+            <span class="row__where">Columbus, OH</span>
+            <span class="row__when">Aug 2023 — May 2025</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__body">
+            <ul>
+              <li>Rebuilt the club website in React with a more interactive UI, better SEO, Core Web Vitals and responsiveness.</li>
+              <li>Organized technical showcases, led committee meetings, and set up infrastructure for the Hack AI hackathon (200+ attendees).</li>
+              <li>Built a facial-recognition model with transfer learning and fine-tuning (PyTorch, Hugging Face, TensorFlow datasets).</li>
+            </ul>
+            <p class="chips"><span>React</span><span>PyTorch</span><span>Hugging Face</span><span>TensorFlow</span></p>
+          </div>
+        </details>
+
+        <details class="row reveal">
+          <summary>
+            <span class="row__idx">04</span>
+            <span class="row__title">CyberPatriot</span>
+            <span class="row__role">Senior Competitor, Windows Lead</span>
+            <span class="row__where">San Diego, CA</span>
+            <span class="row__when">2017 — 2023</span>
+            <span class="row__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="row__body">
+            <ul>
+              <li>Led the Windows security team: Group Policy, firewall rules, and Bash/PowerShell automation for patching and hardening; hunted backdoors and persistence mechanisms.</li>
+              <li>Mentored junior members in threat modeling and incident response. Top 5% nationally of 2,000+ teams every year; 4× national semifinalist.</li>
+            </ul>
+            <p class="chips"><span>Windows</span><span>Linux</span><span>PowerShell</span><span>Networking</span></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <h2 class="label">Projects</h2>
+        <div class="view-toggle" role="tablist" aria-label="Project view">
+          <button role="tab" aria-selected="true" data-view="grid">Grid</button>
+          <button role="tab" aria-selected="false" data-view="index">Index</button>
+        </div>
+      </div>
+
+      <!-- Grid view -->
+      <div class="grid" data-panel="grid">
+        <article class="tile reveal">
+          <a href="https://voyagetravel.app" target="_blank" rel="noopener" class="tile__link">
+            <div class="tile__art art--voyage" aria-hidden="true">
+              <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+                <path d="M40 240 C 110 120, 170 260, 230 150 S 330 60, 360 70" fill="none" stroke="#161616" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+                <circle cx="40" cy="240" r="6" fill="#161616"/>
+                <circle cx="230" cy="150" r="4" fill="none" stroke="#161616" stroke-width="1.5"/>
+                <circle cx="360" cy="70" r="6" fill="#161616"/>
+              </svg>
+            </div>
+            <div class="tile__caption">
+              <h3>Voyage</h3>
+              <p class="muted">AI travel platform · 2026</p>
+            </div>
+            <p class="tile__desc">A freemium SaaS for planning trips with friends. A streaming Claude agent edits itineraries live, collaborators sync over SSE, and photo-verified “sidequests” turn travel into a game. ~28k LOC, solo-built.</p>
+          </a>
+          <p class="tile__links"><a href="https://voyagetravel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Dylanluo05/Voyage" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile__link">
+            <div class="tile__art art--tekky" aria-hidden="true">
+              <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+                <g fill="none" stroke="#F1EFEC" stroke-width="1.2" opacity=".85">
+                  <rect x="40" y="40" width="320" height="220"/>
+                  <line x1="200" y1="40" x2="200" y2="260"/>
+                  <circle cx="200" cy="150" r="36"/>
+                  <rect x="40" y="95" width="52" height="110"/>
+                  <rect x="308" y="95" width="52" height="110"/>
+                </g>
+                <g fill="#F1EFEC" class="players"></g>
+              </svg>
+            </div>
+            <div class="tile__caption">
+              <h3>Tekky</h3>
+              <p class="muted">Soccer training platform · 2026</p>
+            </div>
+            <p class="tile__desc">Ingests pro match-tracking data (22 players + ball at 25 fps, ~3.3M rows per match) into Postgres; batched transactional inserts cut a multi-hour import to ~80 s. Append-only stat ledger and generated multi-week programs.</p>
+          </div>
+          <p class="tile__links"><span class="muted">Private repo</span></p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile__link">
+            <div class="tile__art art--yili" aria-hidden="true">
+              <span class="hanzi">毅力</span>
+            </div>
+            <div class="tile__caption">
+              <h3>Yi Li</h3>
+              <p class="muted">Voice-first assistant · 2026</p>
+            </div>
+            <p class="tile__desc">A local, voice-first personal assistant built on Claude. Streams speech sentence by sentence for sub-second replies, keeps memory across sessions, manages files in a sandbox, and sends proactive morning briefs.</p>
+          </div>
+          <p class="tile__links"><span class="muted">Private repo</span></p>
+        </article>
+
+        <article class="tile reveal">
+          <div class="tile__link">
+            <div class="tile__art art--canvas" aria-hidden="true">
+              <div class="stack"><span></span><span></span><span></span></div>
+            </div>
+            <div class="tile__caption">
+              <h3>Carmen Canvas MCP</h3>
+              <p class="muted">MCP server · 2026</p>
+            </div>
+            <p class="tile__desc">A read-only MCP server and local web app that lets Claude tutor from your actual Ohio State course material: lecture slides, assignments, rubrics and quizzes. It coaches rather than hands over answers.</p>
+          </div>
+          <p class="tile__links"><span class="muted">Private repo</span></p>
+        </article>
+
+        <article class="tile reveal">
+          <a href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener" class="tile__link">
+            <div class="tile__art art--fitspo" aria-hidden="true">
+              <div class="phone"><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="tile__caption">
+              <h3>Fitspo</h3>
+              <p class="muted">iOS app · 2026</p>
+            </div>
+            <p class="tile__desc">A native Swift app for discovering outfit inspiration.</p>
+          </a>
+          <p class="tile__links"><a href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+
+        <article class="tile reveal">
+          <a href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener" class="tile__link">
+            <div class="tile__art art--fiber" aria-hidden="true">
+              <canvas class="hadamard" width="256" height="256"></canvas>
+            </div>
+            <div class="tile__caption">
+              <h3>Multimode Fiber Imaging</h3>
+              <p class="muted">Research · 2022</p>
+            </div>
+            <p class="tile__desc">Hadamard-basis calibration and image reconstruction through multimode optical fiber, built during my research internship at Fudan University.</p>
+          </a>
+          <p class="tile__links"><a href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+      </div>
+
+      <!-- Index view -->
+      <div class="index" data-panel="index" hidden>
+        <div class="index__row index__row--head label muted">
+          <span>Year</span><span>Project</span><span>Type</span><span>Stack</span><span></span>
+        </div>
+        <a class="index__row" href="https://voyagetravel.app" target="_blank" rel="noopener"><span>2026</span><span>Voyage</span><span>SaaS, AI agent</span><span>React, Express, MongoDB, Claude API, Stripe</span><span>↗</span></a>
+        <div class="index__row"><span>2026</span><span>Tekky</span><span>Data platform</span><span>React, Express, Postgres, TensorFlow.js</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Yi Li</span><span>Voice assistant</span><span>Python, Claude API, TTS/STT</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Carmen Canvas MCP</span><span>MCP server</span><span>TypeScript, MCP, Canvas API</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Gaffer</span><span>Creator tools</span><span>Python</span><span class="muted">WIP</span></div>
+        <div class="index__row"><span>2026</span><span>Keep-Up</span><span>Social app</span><span>—</span><span class="muted">WIP</span></div>
+        <div class="index__row"><span>2026</span><span>StyleMatch</span><span>Fashion, personality</span><span>—</span><span class="muted">WIP</span></div>
+        <a class="index__row" href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener"><span>2026</span><span>Fitspo</span><span>iOS app</span><span>Swift</span><span>↗</span></a>
+        <div class="index__row"><span>2025</span><span>FashionAI</span><span>AI wardrobe</span><span>JavaScript, Python</span><span></span></div>
+        <div class="index__row"><span>2024</span><span>BuckeyeFit</span><span>Hack OHI/O 2024</span><span>Python, SQL, Gemini</span><span></span></div>
+        <div class="index__row"><span>2024</span><span>Pickup Central</span><span>Web app</span><span>Node, EJS, MongoDB, JWT, Docker</span><span></span></div>
+        <a class="index__row" href="https://github.com/Dylanluo05/Buckeye-Budgeting" target="_blank" rel="noopener"><span>2023</span><span>Buckeye Budgeting</span><span>Hack OHI/O 2023</span><span>Vue, Flask, Pinia, Cypress</span><span>↗</span></a>
+        <a class="index__row" href="https://github.com/Dylanluo05/DADY-Academy" target="_blank" rel="noopener"><span>2023</span><span>DADY Academy</span><span>STEM tools site</span><span>Jekyll, JavaScript</span><span>↗</span></a>
+        <a class="index__row" href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener"><span>2022</span><span>Multimode Fiber Imaging</span><span>Research</span><span>Python, OpenCV, NumPy</span><span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <h2 class="label">About</h2>
+      </div>
+      <div class="about">
+        <p class="about__lede reveal">
+          I like building the whole thing: the data model, the API, the interface, and lately
+          the agent that sits on top. My work ranges from release-gating test frameworks at a national lab
+          to a travel app with a Claude agent that rewrites your itinerary while you watch.
+        </p>
+        <div class="about__cols reveal">
+          <div>
+            <h3 class="label muted">Education</h3>
+            <p>The Ohio State University<br />B.S. Computer Science &amp; Engineering<br /><span class="muted">AI specialization · Business minor · 2027</span></p>
+            <p class="muted">National Buckeye Scholarship</p>
+          </div>
+          <div>
+            <h3 class="label muted">Languages</h3>
+            <p>TypeScript, JavaScript, Java, Python, SQL, C, C++, Bash, PowerShell</p>
+          </div>
+          <div>
+            <h3 class="label muted">Frameworks</h3>
+            <p>React, Node / Express, Spring Boot, JPA / JAX-RS, Playwright, PyTorch, TensorFlow</p>
+          </div>
+          <div>
+            <h3 class="label muted">Platforms</h3>
+            <p>AWS, Docker, Kubernetes, PostgreSQL, MongoDB, Claude API, MCP, Stripe, OAuth2 / JWT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="section__head">
+        <h2 class="label">Contact</h2>
+      </div>
+      <div class="contact__body reveal">
+        <p class="contact__big">
+          <a href="mailto:dylan.luo.777@gmail.com">dylan.luo.777@gmail.com</a>
+          <button class="copy" type="button" data-copy="dylan.luo.777@gmail.com">Copy</button>
+        </p>
+        <p class="contact__links">
+          <a href="https://www.linkedin.com/in/dylanluo05" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Dylanluo05" target="_blank" rel="noopener">GitHub ↗</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Dylan Luo</span>
+    <span class="muted">Columbus, OH — <span id="clock">--:--</span></span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
