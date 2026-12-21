@@ -8,241 +8,575 @@
   <meta property="og:title" content="Dylan Luo — Software Engineer" />
   <meta property="og:description" content="Full-stack products and agentic AI tooling." />
   <meta name="theme-color" content="#F1EFEC" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='50%25' y='56%25' font-family='Helvetica,Arial' font-weight='600' font-size='30' fill='%23F1EFEC' text-anchor='middle' dominant-baseline='middle'%3EDL%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b59ff'/%3E%3Ctext x='50%25' y='56%25' font-family='Helvetica,Arial' font-weight='600' font-size='30' fill='%23fff' text-anchor='middle' dominant-baseline='middle'%3EDL%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>document.documentElement.classList.replace("no-js", "js");</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Corner-anchored header -->
   <header class="topbar">
-    <a href="#top" class="topbar__name">Dylan Luo</a>
-    <p class="topbar__role">Software engineer<span class="muted"> — Agentic tools &amp; full-stack products</span></p>
+    <a href="#top" class="topbar__name"><span class="avatar" aria-hidden="true">DL</span>Dylan Luo</a>
     <nav class="topbar__nav" aria-label="Primary">
-      <a href="#work">Work</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#work">+ Work</a>
+      <a href="#projects">+ Projects</a>
+      <a href="#pitch">+ Pitch</a>
+      <a href="#about">+ About</a>
     </nav>
+    <a href="#contact" class="topbar__cta">+ Get in touch</a>
   </header>
 
   <main id="main">
-    <!-- Hero -->
+    <!-- ============ Hero ============ -->
     <section class="hero" id="top">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <p class="hero__fig" aria-hidden="true"><span class="label muted">Fig. 01 — 滴水穿石</span><span>Dripping water wears through stone.</span><span class="muted">Drag to turn · click to drop</span></p>
       <h1 class="hero__title reveal">
         <span>Dylan Luo</span>
-        <span class="muted">builds web products</span>
+        <span class="muted">builds <span class="rotator" data-words='[["web products","blue"],["AI agents","violet"],["data pipelines","orange"],["mobile apps","green"]]'>web products</span></span>
         <span class="muted">and agentic AI tools.</span>
       </h1>
-      <div class="hero__meta reveal">
-        <p>
-          Computer Science &amp; Engineering at Ohio State (AI specialization, business minor).
-          Currently interning at Lawrence Berkeley National Laboratory, on research-network
-          orchestration software and AI-driven end-to-end testing.
-        </p>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Open to 2027 new-grad roles</p>
-      </div>
+      <dl class="facts reveal">
+        <div><dt>Currently</dt><dd>Berkeley Lab</dd></div>
+        <div><dt>Studying</dt><dd>Ohio State CSE ’27</dd></div>
+        <div><dt>Based</dt><dd>Columbus, OH</dd></div>
+        <div><dt>Status</dt><dd><span class="dot" aria-hidden="true"></span>Open to new-grad roles</dd></div>
+      </dl>
     </section>
 
-    <!-- Experience -->
+    <!-- ============ 01 Experience ============ -->
     <section class="section" id="work">
-      <div class="section__head">
+      <div class="section__side">
+        <span class="num">01</span>
         <h2 class="label">Experience</h2>
-        <span class="label muted">2017 — Present</span>
       </div>
+      <div class="section__main">
+        <h3 class="headline reveal">Where I’ve<br /><span class="muted">built things.</span></h3>
 
-      <div class="rows">
-        <details class="row reveal" open>
-          <summary>
-            <span class="row__idx">01</span>
-            <span class="row__title">Lawrence Berkeley National Laboratory</span>
-            <span class="row__role">Software Engineering Intern</span>
-            <span class="row__where">Berkeley, CA</span>
-            <span class="row__when">Feb 2025 — Present</span>
-            <span class="row__toggle" aria-hidden="true"></span>
-          </summary>
-          <div class="row__body">
-            <ul>
-              <li>Engineered an <strong>agentic AI end-to-end framework for SENSE-O</strong> (Playwright MCP, TypeScript, Keycloak OAuth2) used to validate official releases: 100+ specs across 16 feature areas that drive the real UI, then re-verify the backend, surfacing frontend null-handling bugs.</li>
-              <li>Added change-impact tracking that maps Java/JAX-RS routes, OpenAPI specs and React components to 100+ tests, with a human-approval gate, and packaged the whole workflow as a Claude Code plugin.</li>
-              <li>Built a global <strong>Audit Record service</strong> (JPA, JAX-RS) tracking instance lifecycle events, with a React audit table: multi-filter chips, saved presets, date ranges and CSV export. Moved the OpenAPI spec and JAX-RS layer for 6 core resources to a spec-driven workflow.</li>
-              <li>Upgraded the <strong>Visualization Network Manager</strong> with autosaved graph state, fuzzy node search, picture-in-picture views, ghost nodes and JSON import/export across multi-layer topologies.</li>
-              <li>Architected the <strong>Service Profile Catalog</strong> (100+ profiles per user) with folders, tagging, search and REST APIs, plus a reusable User Management component used in 5+ portal modules.</li>
-            </ul>
-            <p class="chips"><span>React</span><span>Java</span><span>TypeScript</span><span>Playwright</span><span>MCP</span><span>JAX-RS</span><span>CI/CD</span></p>
-          </div>
-        </details>
+        <div class="rows">
+          <details class="row reveal" open>
+            <summary>
+              <span class="row__name"><b>Lawrence Berkeley National Laboratory</b><small class="muted">Software Engineering Intern · <span data-since="2025-02">Present</span></small></span>
+              <span class="row__when">Feb 2025 — Present</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="row__body">
+              <div class="stats">
+                <div class="c-blue"><b data-count="100">100</b><span>+</span><p>E2E specs gating releases</p></div>
+                <div class="c-violet"><b data-count="16">16</b><p>feature areas covered</p></div>
+                <div class="c-orange"><b data-count="5">5</b><span>+</span><p>portal modules, one component</p></div>
+              </div>
+              <ul>
+                <li>Agentic E2E test framework for SENSE-O, shipped as a Claude Code plugin</li>
+                <li>Audit Record service and React audit table</li>
+                <li>Network topology visualizer and Service Profile Catalog</li>
+              </ul>
+              <p class="chips"><span>React</span><span>Java</span><span>TypeScript</span><span>Playwright</span><span>MCP</span><span>JAX-RS</span></p>
+            </div>
+          </details>
 
-        <details class="row reveal">
-          <summary>
-            <span class="row__idx">02</span>
-            <span class="row__title">Fudan University</span>
-            <span class="row__role">Research Intern</span>
-            <span class="row__where">Shanghai, China</span>
-            <span class="row__when">Jun — Oct 2022</span>
-            <span class="row__toggle" aria-hidden="true"></span>
-          </summary>
-          <div class="row__body">
-            <ul>
-              <li>Developed a high-accuracy <strong>multimode fiber image transmission</strong> program alongside PhD researchers, applying linear-algebra models (Hadamard matrices) for fiber calibration and error correction; findings were published internally.</li>
-              <li>Built a NumPy / SciPy / OpenCV pipeline that turns raw fiber output into readable images, with preprocessing, visualization and validation that the reconstruction worked.</li>
-            </ul>
-            <p class="chips"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>SciPy</span><span>Linear algebra</span></p>
-            <p><a class="link" href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener">View repository ↗</a></p>
-          </div>
-        </details>
+          <details class="row reveal">
+            <summary>
+              <span class="row__name"><b>Fudan University</b><small class="muted">Research Intern · 5 mos</small></span>
+              <span class="row__when">Jun — Oct 2022</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="row__body">
+              <ul>
+                <li>Image transmission through multimode fiber, calibrated with Hadamard matrices</li>
+                <li>Reconstruction pipeline from raw fiber output to readable images</li>
+              </ul>
+              <p class="chips"><span>Python</span><span>OpenCV</span><span>NumPy</span><span>SciPy</span></p>
+            </div>
+          </details>
 
-        <details class="row reveal">
-          <summary>
-            <span class="row__idx">03</span>
-            <span class="row__title">OSU AI Club</span>
-            <span class="row__role">Technology Committee</span>
-            <span class="row__where">Columbus, OH</span>
-            <span class="row__when">Aug 2023 — May 2025</span>
-            <span class="row__toggle" aria-hidden="true"></span>
-          </summary>
-          <div class="row__body">
-            <ul>
-              <li>Rebuilt the club website in React with a more interactive UI, better SEO, Core Web Vitals and responsiveness.</li>
-              <li>Organized technical showcases, led committee meetings, and set up infrastructure for the Hack AI hackathon (200+ attendees).</li>
-              <li>Built a facial-recognition model with transfer learning and fine-tuning (PyTorch, Hugging Face, TensorFlow datasets).</li>
-            </ul>
-            <p class="chips"><span>React</span><span>PyTorch</span><span>Hugging Face</span><span>TensorFlow</span></p>
-          </div>
-        </details>
+          <details class="row reveal">
+            <summary>
+              <span class="row__name"><b>OSU AI Club</b><small class="muted">Technology Committee · 1 yr 10 mos</small></span>
+              <span class="row__when">Aug 2023 — May 2025</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="row__body">
+              <div class="stats">
+                <div class="c-green"><b data-count="200">200</b><span>+</span><p>Hack AI attendees supported</p></div>
+              </div>
+              <ul>
+                <li>Rebuilt the club website in React</li>
+                <li>Facial-recognition model via transfer learning</li>
+              </ul>
+              <p class="chips"><span>React</span><span>PyTorch</span><span>Hugging Face</span></p>
+            </div>
+          </details>
 
-        <details class="row reveal">
-          <summary>
-            <span class="row__idx">04</span>
-            <span class="row__title">CyberPatriot</span>
-            <span class="row__role">Senior Competitor, Windows Lead</span>
-            <span class="row__where">San Diego, CA</span>
-            <span class="row__when">2017 — 2023</span>
-            <span class="row__toggle" aria-hidden="true"></span>
-          </summary>
-          <div class="row__body">
-            <ul>
-              <li>Led the Windows security team: Group Policy, firewall rules, and Bash/PowerShell automation for patching and hardening; hunted backdoors and persistence mechanisms.</li>
-              <li>Mentored junior members in threat modeling and incident response. Top 5% nationally of 2,000+ teams every year; 4× national semifinalist.</li>
-            </ul>
-            <p class="chips"><span>Windows</span><span>Linux</span><span>PowerShell</span><span>Networking</span></p>
-          </div>
-        </details>
+          <details class="row reveal">
+            <summary>
+              <span class="row__name"><b>CyberPatriot</b><small class="muted">Senior Competitor, Windows Lead · 6 yrs</small></span>
+              <span class="row__when">2017 — 2023</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="row__body">
+              <div class="stats">
+                <div class="c-blue"><b>Top 5%</b><p>of 2,000+ teams, every year</p></div>
+                <div class="c-orange"><b data-count="4">4</b><span>×</span><p>national semifinalist</p></div>
+              </div>
+              <p class="chips"><span>Windows</span><span>Linux</span><span>PowerShell</span><span>Networking</span></p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <div class="section__head">
-        <h2 class="label">Projects</h2>
+    <!-- ============ 02 Projects ============ -->
+    <section class="section section--wide" id="projects">
+      <div class="section__side">
+        <span class="num">02</span>
+        <h2 class="label">Selected work</h2>
         <div class="view-toggle" role="tablist" aria-label="Project view">
-          <button role="tab" aria-selected="true" data-view="grid">Grid</button>
+          <button role="tab" aria-selected="true" data-view="rows">Featured</button>
           <button role="tab" aria-selected="false" data-view="index">Index</button>
         </div>
       </div>
+      <div class="section__main">
+        <h3 class="headline reveal">Products I’ve<br /><span class="muted">designed and shipped.</span></h3>
+      </div>
 
-      <!-- Grid view -->
-      <div class="grid" data-panel="grid">
-        <article class="tile reveal">
-          <a href="https://voyagetravel.app" target="_blank" rel="noopener" class="tile__link">
-            <div class="tile__art art--voyage" aria-hidden="true">
-              <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-                <path d="M40 240 C 110 120, 170 260, 230 150 S 330 60, 360 70" fill="none" stroke="#161616" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
-                <circle cx="40" cy="240" r="6" fill="#161616"/>
-                <circle cx="230" cy="150" r="4" fill="none" stroke="#161616" stroke-width="1.5"/>
-                <circle cx="360" cy="70" r="6" fill="#161616"/>
-              </svg>
+      <div class="works" data-panel="rows">
+        <!-- Voyage -->
+        <article class="work reveal" style="--swatch:#2b59ff">
+          <div class="work__text">
+            <span class="work__meta">AI travel platform · 2026</span>
+            <h4>Voyage</h4>
+            <p>Trip planning with a Claude agent that edits itineraries live.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Stack</dt><dd>React, Express, MongoDB, Claude API, Stripe</dd></div><div><dt>Status</dt><dd><span class="live"></span>Live at voyagetravel.app</dd></div></dl>
+            <p class="work__links"><a href="https://voyagetravel.app" target="_blank" rel="noopener">+ Visit site ↗</a><a href="https://github.com/Dylanluo05/Voyage" target="_blank" rel="noopener">+ Code ↗</a></p>
+          </div>
+          <figure class="work__fig">
+            <div class="work__art art--video">
+              <video src="assets/voyage-walkthrough.mp4" poster="assets/voyage-poster.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the Voyage website"></video>
+              <button class="video__toggle" type="button" aria-label="Pause video">Pause</button>
             </div>
-            <div class="tile__caption">
-              <h3>Voyage</h3>
-              <p class="muted">AI travel platform · 2026</p>
-            </div>
-            <p class="tile__desc">A freemium SaaS for planning trips with friends. A streaming Claude agent edits itineraries live, collaborators sync over SSE, and photo-verified “sidequests” turn travel into a game. ~28k LOC, solo-built.</p>
-          </a>
-          <p class="tile__links"><a href="https://voyagetravel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Dylanluo05/Voyage" target="_blank" rel="noopener">Code ↗</a></p>
+            <figcaption>Fig. 2.1 — Screen recording of voyagetravel.app: landing, features, Discover, a shared itinerary.</figcaption>
+          </figure>
         </article>
 
-        <article class="tile reveal">
-          <div class="tile__link">
-            <div class="tile__art art--tekky" aria-hidden="true">
-              <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-                <g fill="none" stroke="#F1EFEC" stroke-width="1.2" opacity=".85">
-                  <rect x="40" y="40" width="320" height="220"/>
-                  <line x1="200" y1="40" x2="200" y2="260"/>
-                  <circle cx="200" cy="150" r="36"/>
-                  <rect x="40" y="95" width="52" height="110"/>
-                  <rect x="308" y="95" width="52" height="110"/>
+        <!-- Keep-Up -->
+        <article class="work reveal" style="--swatch:#0f9d63">
+          <div class="work__text">
+            <span class="work__meta">Rivalry app · 2026</span>
+            <h4>Keep-Up</h4>
+            <p>Challenge a friend; real GitHub, LeetCode and gym activity keeps score.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Stack</dt><dd>React, Express, Prisma, Postgres</dd></div><div><dt>Status</dt><dd><span class="wip"></span>In development</dd></div></dl>
+          </div>
+          <figure class="work__fig">
+            <div class="work__art art--keepup" aria-hidden="true">
+            <div class="rivalry">
+              <div class="rivalry__players"><span>You</span><span>Rival</span></div>
+              <div class="rivalry__score"><span>42</span><i>vs</i><span>37</span></div>
+              <div class="rivalry__bar"><i style="--w:.84"></i></div>
+              <div class="rivalry__bar rivalry__bar--b"><i style="--w:.74"></i></div>
+              <div class="rivalry__tags"><span>GitHub</span><span>LeetCode</span><span>Gym</span><span>Study</span></div>
+            </div>
+          </div>
+            <figcaption>Fig. 2.2 — Head-to-head season score, built from connected activity.</figcaption>
+          </figure>
+        </article>
+
+        <!-- Gaffer -->
+        <article class="work reveal" style="--swatch:#f2572b">
+          <div class="work__text">
+            <span class="work__meta">Personal assistant · 2026</span>
+            <h4>Gaffer</h4>
+            <p>Deadlines, reminders and long-term goals in one place.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>API</dd></div><div><dt>Stack</dt><dd>FastAPI, PostgreSQL, pytest, GitHub Actions</dd></div><div><dt>Status</dt><dd><span class="wip"></span>In development</dd></div></dl>
+          </div>
+          <figure class="work__fig">
+            <div class="work__art art--gaffer" aria-hidden="true">
+            <svg viewBox="0 0 640 400">
+              <defs>
+                <filter id="gf-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#7a3a1c" flood-opacity=".18"/></filter>
+              </defs>
+              <g filter="url(#gf-sh)">
+                <rect x="40" y="36" width="560" height="318" rx="14" fill="#fffdfb"/>
+              </g>
+              <!-- title bar -->
+              <circle cx="62" cy="56" r="4.5" fill="#ff6a3d"/><circle cx="76" cy="56" r="4.5" fill="#f5c04a"/><circle cx="90" cy="56" r="4.5" fill="#00c26e"/>
+              <text x="320" y="60" text-anchor="middle" font-family="Inter Tight, Helvetica" font-size="11" font-weight="600" fill="#161616">Gaffer</text>
+              <line x1="40" y1="74" x2="600" y2="74" stroke="#efe9e3"/>
+              <!-- sidebar -->
+              <rect x="40" y="74" width="196" height="280" fill="#faf6f1"/>
+              <g font-family="Inter Tight, Helvetica" fill="#161616">
+                <text x="58" y="100" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing=".08em" fill="#9b978e">THIS WEEK</text>
+                <g transform="translate(58 116)">
+                  <rect width="160" height="36" rx="8" fill="#fff" stroke="#f0e6dc"/>
+                  <circle cx="14" cy="18" r="4" fill="#ff6a3d"/>
+                  <text x="26" y="22" font-size="11" font-weight="500">Problem set 6</text>
+                  <text x="148" y="22" font-size="10" text-anchor="end" fill="#ff6a3d" font-weight="600">2d</text>
                 </g>
-                <g fill="#F1EFEC" class="players"></g>
+                <g transform="translate(58 160)">
+                  <rect width="160" height="36" rx="8" fill="#fff" stroke="#f0e6dc"/>
+                  <circle cx="14" cy="18" r="4" fill="#2b59ff"/>
+                  <text x="26" y="16" font-size="11" font-weight="500">Job applications</text>
+                  <rect x="26" y="22" width="100" height="4" rx="2" fill="#e8ecff"/><rect x="26" y="22" width="60" height="4" rx="2" fill="#2b59ff"/>
+                  <text x="148" y="27" font-size="10" text-anchor="end" fill="#6b6962">3/5</text>
+                </g>
+                <g transform="translate(58 204)">
+                  <rect width="160" height="36" rx="8" fill="#fff" stroke="#f0e6dc"/>
+                  <circle cx="14" cy="18" r="4" fill="#7c5cff"/>
+                  <text x="26" y="22" font-size="11" font-weight="500">Finals study plan</text>
+                  <text x="148" y="22" font-size="10" text-anchor="end" fill="#6b6962">Mon</text>
+                </g>
+                <!-- goal ring -->
+                <g transform="translate(58 262)">
+                  <circle cx="22" cy="22" r="18" fill="none" stroke="#efe6dc" stroke-width="5"/>
+                  <circle cx="22" cy="22" r="18" fill="none" stroke="#00c26e" stroke-width="5" stroke-linecap="round" stroke-dasharray="70 113" transform="rotate(-90 22 22)"/>
+                  <text x="52" y="19" font-size="11" font-weight="600">Long-term goals</text>
+                  <text x="52" y="34" font-size="10" fill="#6b6962">62% this season</text>
+                </g>
+              </g>
+              <!-- calendar -->
+              <g font-family="Inter Tight, Helvetica">
+                <text x="258" y="102" font-size="15" font-weight="600" fill="#161616">December</text>
+                <g class="gf-cal" transform="translate(258 118)"></g>
+              </g>
+              <!-- toast -->
+              <g class="gf-toast" transform="translate(342 300)">
+                <rect width="236" height="44" rx="10" fill="#161616"/>
+                <circle cx="22" cy="22" r="11" fill="#ff6a3d"/>
+                <path d="M22 15.5c-2.8 0-4.4 2-4.4 4.6v3l-1.6 2.4h12l-1.6-2.4v-3c0-2.6-1.6-4.6-4.4-4.6zm-1.6 11h3.2a1.6 1.6 0 0 1-3.2 0z" fill="#fff"/>
+                <text x="42" y="19" font-family="Inter Tight, Helvetica" font-size="10" fill="#9b978e">Reminder</text>
+                <text x="42" y="33" font-family="Inter Tight, Helvetica" font-size="11.5" font-weight="500" fill="#fff">Problem set 6 is due in 2 days</text>
+              </g>
+            </svg>
+          </div>
+            <figcaption>Fig. 2.3 — Weekly deadlines, goals and a reminder as they surface.</figcaption>
+          </figure>
+        </article>
+
+        <!-- Tekky -->
+        <article class="work reveal" style="--swatch:#1d43d8">
+          <div class="work__text">
+            <span class="work__meta">Soccer platform · 2026</span>
+            <h4>Tekky</h4>
+            <p>Pro match-tracking data, 3.3M rows per match, imported in ~80 s.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Stack</dt><dd>React, Express, Postgres, TensorFlow.js</dd></div></dl>
+          </div>
+          <figure class="work__fig">
+            <div class="work__art art--tekky" aria-hidden="true">
+              <svg viewBox="0 0 640 400">
+                <defs>
+                  <pattern id="tk-stripes" width="52" height="300" patternUnits="userSpaceOnUse"><rect width="26" height="300" fill="#fff" opacity=".035"/></pattern>
+                </defs>
+                <rect width="640" height="400" fill="#1d43d8"/>
+                <g transform="translate(60 54)">
+                  <rect width="520" height="300" fill="url(#tk-stripes)"/>
+                  <g fill="none" stroke="#dfe6ff" stroke-opacity=".55" stroke-width="1.2">
+                    <rect width="520" height="300"/>
+                    <line x1="260" y1="0" x2="260" y2="300"/>
+                    <circle cx="260" cy="150" r="46"/>
+                    <rect y="70" width="80" height="160"/><rect y="114" width="28" height="72"/>
+                    <path d="M80 122 A46 46 0 0 1 80 178"/>
+                    <rect x="440" y="70" width="80" height="160"/><rect x="492" y="114" width="28" height="72"/>
+                    <path d="M440 122 A46 46 0 0 0 440 178"/>
+                    <rect x="-8" y="132" width="8" height="36"/>
+                  </g>
+                  <rect class="tk-net" x="520" y="132" width="8" height="36" fill="#fff" fill-opacity="0" stroke="#dfe6ff" stroke-opacity=".55" stroke-width="1.2"/>
+                  <line class="tk-passline" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 5" stroke-opacity="0"/>
+                  <g class="tk-players"></g>
+                  <circle class="tk-ring" r="10" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/>
+                  <circle class="tk-ball" r="3.4" fill="#fff"/>
+                </g>
+                <text x="60" y="34" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing=".08em" fill="#dfe6ff" fill-opacity=".8">REPLAY · 25 FPS TRACKING</text>
+                <text class="tk-phase" x="580" y="34" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing=".08em" fill="#fff">BUILD-UP</text>
               </svg>
             </div>
-            <div class="tile__caption">
-              <h3>Tekky</h3>
-              <p class="muted">Soccer training platform · 2026</p>
-            </div>
-            <p class="tile__desc">Ingests pro match-tracking data (22 players + ball at 25 fps, ~3.3M rows per match) into Postgres; batched transactional inserts cut a multi-hour import to ~80 s. Append-only stat ledger and generated multi-week programs.</p>
-          </div>
-          <p class="tile__links"><span class="muted">Private repo</span></p>
+            <figcaption>Fig. 2.4 — A replayed attack drawn from tracking data: build-up, switch, cross, finish.</figcaption>
+          </figure>
         </article>
 
-        <article class="tile reveal">
-          <div class="tile__link">
-            <div class="tile__art art--yili" aria-hidden="true">
-              <span class="hanzi">毅力</span>
-            </div>
-            <div class="tile__caption">
-              <h3>Yi Li</h3>
-              <p class="muted">Voice-first assistant · 2026</p>
-            </div>
-            <p class="tile__desc">A local, voice-first personal assistant built on Claude. Streams speech sentence by sentence for sub-second replies, keeps memory across sessions, manages files in a sandbox, and sends proactive morning briefs.</p>
+        <!-- Yi Li -->
+        <article class="work reveal" style="--swatch:#6b4cf0">
+          <div class="work__text">
+            <span class="work__meta">Voice assistant · 2026</span>
+            <h4>Yi Li</h4>
+            <p>A local, voice-first assistant with memory. 毅力 means perseverance.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>Desktop, runs locally</dd></div><div><dt>Stack</dt><dd>Python, Claude API, speech I/O</dd></div></dl>
           </div>
-          <p class="tile__links"><span class="muted">Private repo</span></p>
+          <figure class="work__fig">
+            <div class="work__art art--yili" aria-hidden="true">
+            <span class="hanzi">毅力</span>
+            <div class="wave"></div>
+          </div>
+            <figcaption>Fig. 2.5 — 毅力 (yìlì): perseverance.</figcaption>
+          </figure>
         </article>
 
-        <article class="tile reveal">
-          <div class="tile__link">
-            <div class="tile__art art--canvas" aria-hidden="true">
-              <div class="stack"><span></span><span></span><span></span></div>
-            </div>
-            <div class="tile__caption">
-              <h3>Carmen Canvas MCP</h3>
-              <p class="muted">MCP server · 2026</p>
-            </div>
-            <p class="tile__desc">A read-only MCP server and local web app that lets Claude tutor from your actual Ohio State course material: lecture slides, assignments, rubrics and quizzes. It coaches rather than hands over answers.</p>
+        <!-- Canvas MCP -->
+        <article class="work reveal" style="--swatch:#8f7cf6">
+          <div class="work__text">
+            <span class="work__meta">MCP server · 2026</span>
+            <h4>Carmen Canvas MCP</h4>
+            <p>Claude tutors from your real course slides, assignments and rubrics.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>MCP server + local web app</dd></div><div><dt>Stack</dt><dd>TypeScript, MCP, Canvas API</dd></div></dl>
           </div>
-          <p class="tile__links"><span class="muted">Private repo</span></p>
+          <figure class="work__fig">
+            <div class="work__art art--canvas" aria-hidden="true">
+            <svg viewBox="0 0 640 400">
+              <defs>
+                <filter id="cv-sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#3a2a8a" flood-opacity=".18"/></filter>
+              </defs>
+              <!-- slide -->
+              <g filter="url(#cv-sh)" transform="translate(40 70) rotate(-3)">
+                <rect width="236" height="250" rx="10" fill="#fff"/>
+              </g>
+              <g transform="translate(40 70) rotate(-3)" font-family="Inter Tight, Helvetica">
+                <rect width="236" height="30" rx="10" fill="#c8102e"/><rect y="20" width="236" height="10" fill="#c8102e"/>
+                <text x="14" y="19" font-size="10" font-weight="600" fill="#fff">Lecture 7 · Search</text>
+                <text x="222" y="19" font-size="9" fill="#fff" text-anchor="end" opacity=".85">12 / 34</text>
+                <text x="16" y="60" font-size="16" font-weight="600" fill="#161616">A* search</text>
+                <g stroke="#c9c3ef" stroke-width="1.5">
+                  <line x1="40" y1="100" x2="100" y2="84"/><line x1="40" y1="100" x2="92" y2="132"/><line x1="100" y1="84" x2="160" y2="104"/><line x1="92" y1="132" x2="160" y2="104"/><line x1="160" y1="104" x2="206" y2="88"/>
+                </g>
+                <g stroke="#7c5cff" stroke-width="2.5"><line x1="40" y1="100" x2="92" y2="132"/><line x1="92" y1="132" x2="160" y2="104"/><line x1="160" y1="104" x2="206" y2="88"/></g>
+                <g fill="#fff" stroke="#7c5cff" stroke-width="2"><circle cx="40" cy="100" r="7"/><circle cx="100" cy="84" r="7" stroke="#c9c3ef"/><circle cx="92" cy="132" r="7"/><circle cx="160" cy="104" r="7"/><circle cx="206" cy="88" r="7" fill="#7c5cff"/></g>
+                <text x="16" y="176" font-family="JetBrains Mono, monospace" font-size="11" fill="#161616">f(n) = g(n) + h(n)</text>
+                <g fill="#e6e1f7"><rect x="16" y="192" width="190" height="6" rx="3"/><rect x="16" y="206" width="160" height="6" rx="3"/><rect x="16" y="220" width="176" height="6" rx="3"/></g>
+              </g>
+              <!-- MCP connector -->
+              <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing=".06em">
+                <path class="cv-flow" d="M282 196 C 300 196, 306 196, 330 196" stroke="#7c5cff" stroke-width="2" stroke-dasharray="3 5" fill="none"/>
+                <rect x="276" y="172" width="58" height="20" rx="10" fill="#161616"/><text x="305" y="185" text-anchor="middle" fill="#fff">MCP</text>
+              </g>
+              <!-- chat -->
+              <g filter="url(#cv-sh)"><rect x="340" y="40" width="262" height="320" rx="14" fill="#fff"/></g>
+              <g font-family="Inter Tight, Helvetica">
+                <text x="358" y="66" font-size="11" font-weight="600" fill="#161616">Tutor · CSE course</text>
+                <line x1="340" y1="80" x2="602" y2="80" stroke="#f0edf9"/>
+                <rect x="420" y="96" width="166" height="44" rx="12" fill="#161616"/>
+                <text x="432" y="114" font-size="10.5" fill="#fff">Why is A* optimal if h(n)</text>
+                <text x="432" y="129" font-size="10.5" fill="#fff">never overestimates?</text>
+                <rect x="356" y="154" width="210" height="104" rx="12" fill="#efeaff"/>
+                <g fill="#c9bdf7"><rect x="370" y="170" width="170" height="6" rx="3"/><rect x="370" y="184" width="182" height="6" rx="3"/><rect x="370" y="198" width="150" height="6" rx="3"/><rect x="370" y="212" width="166" height="6" rx="3"/></g>
+                <rect x="370" y="228" width="138" height="20" rx="10" fill="#fff"/>
+                <circle cx="382" cy="238" r="4" fill="#7c5cff"/>
+                <text x="392" y="242" font-size="9.5" font-weight="500" fill="#4b3bb5">Lecture 7 · slide 12</text>
+                <rect x="356" y="310" width="230" height="34" rx="17" fill="#f6f4fd" stroke="#e6e1f7"/>
+                <text x="372" y="331" font-size="10.5" fill="#9b978e">Ask about your course…</text>
+                <circle cx="568" cy="327" r="11" fill="#7c5cff"/><path d="M564 327h8m-3-3.5 3.5 3.5-3.5 3.5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+            <figcaption>Fig. 2.6 — A tutor answer grounded in the actual lecture slide.</figcaption>
+          </figure>
         </article>
 
-        <article class="tile reveal">
-          <a href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener" class="tile__link">
-            <div class="tile__art art--fitspo" aria-hidden="true">
-              <div class="phone"><span></span><span></span><span></span><span></span></div>
-            </div>
-            <div class="tile__caption">
-              <h3>Fitspo</h3>
-              <p class="muted">iOS app · 2026</p>
-            </div>
-            <p class="tile__desc">A native Swift app for discovering outfit inspiration.</p>
+        <!-- Fitspo -->
+        <article class="work reveal" style="--swatch:#c08a5c">
+          <div class="work__text">
+            <span class="work__meta">iOS app · 2026</span>
+            <h4>Fitspo</h4>
+            <p>Outfit inspiration, native on iPhone.</p>
+            <dl class="spec"><div><dt>Platform</dt><dd>iOS</dd></div><div><dt>Stack</dt><dd>Swift</dd></div></dl>
+            <p class="work__links"><a href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener">+ Code ↗</a></p>
+          </div>
+          <figure class="work__fig">
+            <a class="work__art art--fitspo" href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener" aria-label="Open Fitspo on GitHub">
+            <svg viewBox="0 0 640 400" aria-hidden="true">
+              <defs>
+                <filter id="fs-sh" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5a3518" flood-opacity=".28"/></filter>
+                <linearGradient id="fs-side" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset=".22" stop-color="#000" stop-opacity="0"/>
+                  <stop offset=".62" stop-color="#fff" stop-opacity=".07"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/>
+                </linearGradient>
+                <linearGradient id="fs-top" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity=".12"/>
+                </linearGradient>
+
+                <!-- tee -->
+                <symbol id="fs-tee" viewBox="0 0 100 100">
+                  <path id="fs-tee-body" d="M31 13 C37 17.5 44 19.5 50 19.5 C56 19.5 63 17.5 69 13 L87 22.5 C90.5 24.3 91.6 28 89.9 31.4 L84.2 42.6 C83.2 44.6 80.8 45.5 78.7 44.6 L72.6 42 L73.4 87.5 C73.4 90.6 71.2 92.6 68.2 92.6 L31.8 92.6 C28.8 92.6 26.6 90.6 26.6 87.5 L27.4 42 L21.3 44.6 C19.2 45.5 16.8 44.6 15.8 42.6 L10.1 31.4 C8.4 28 9.5 24.3 13 22.5 Z" fill="currentColor"/>
+                  <use href="#fs-tee-body" fill="url(#fs-side)"/>
+                  <path d="M39.5 14.8 C43.5 20.8 56.5 20.8 60.5 14.8 C56.6 17.2 43.4 17.2 39.5 14.8 Z" fill="#000" fill-opacity=".28"/>
+                  <path d="M38 14.2 C42.5 22.6 57.5 22.6 62 14.2" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="2.2"/>
+                  <g fill="none" stroke="#000" stroke-opacity=".13" stroke-width="1">
+                    <path d="M15.3 39.6 L25.4 35.2"/><path d="M84.7 39.6 L74.6 35.2"/>
+                    <path d="M27 87.4 C40 88.4 60 88.4 73 87.4"/>
+                    <path d="M27.6 42 C28.4 34 28 28 26 24"/><path d="M72.4 42 C71.6 34 72 28 74 24"/>
+                  </g>
+                  <g fill="none" stroke="#000" stroke-opacity=".08" stroke-width="1.6" stroke-linecap="round">
+                    <path d="M33 47 C40 53 44 60 43 70"/><path d="M66 50 C61 57 59 63 60 72"/><path d="M45 80 C49 83 53 83 57 81"/>
+                  </g>
+                </symbol>
+
+                <!-- overshirt -->
+                <symbol id="fs-jacket" viewBox="0 0 100 100">
+                  <path id="fs-jk-body" d="M31 11.5 L41.5 7.5 L50 13.5 L58.5 7.5 L69 11.5 L84.5 18.5 C87.8 20 89.6 23.2 89.3 26.8 L86.6 85.2 C86.5 87.8 84.5 89.6 82 89.6 L77.6 89.6 C76.4 89.6 75.5 88.7 75.4 87.6 L73.6 50 L72.6 91.8 C72.6 93.7 71 95.2 69.1 95.2 L30.9 95.2 C29 95.2 27.4 93.7 27.4 91.8 L26.4 50 L24.6 87.6 C24.5 88.7 23.6 89.6 22.4 89.6 L18 89.6 C15.5 89.6 13.5 87.8 13.4 85.2 L10.7 26.8 C10.4 23.2 12.2 20 15.5 18.5 Z" fill="currentColor"/>
+                  <use href="#fs-jk-body" fill="url(#fs-side)"/>
+                  <path d="M41.5 7.5 L35.6 21.2 C35.3 22 35.8 22.8 36.6 23 L46.6 25.4 L50 13.5 Z" fill="currentColor"/>
+                  <path d="M41.5 7.5 L35.6 21.2 C35.3 22 35.8 22.8 36.6 23 L46.6 25.4 L50 13.5 Z" fill="#000" fill-opacity=".14" stroke="#000" stroke-opacity=".22" stroke-width=".8"/>
+                  <path d="M58.5 7.5 L64.4 21.2 C64.7 22 64.2 22.8 63.4 23 L53.4 25.4 L50 13.5 Z" fill="#fff" fill-opacity=".06" stroke="#000" stroke-opacity=".22" stroke-width=".8"/>
+                  <path d="M50 13.5 L50 95.2" stroke="#000" stroke-opacity=".28" stroke-width="1"/>
+                  <path d="M52.6 26 L52.6 95" stroke="#000" stroke-opacity=".1" stroke-width=".8" stroke-dasharray="1.4 1.6"/>
+                  <g fill="#efe7da" stroke="#000" stroke-opacity=".3" stroke-width=".5">
+                    <circle cx="51.6" cy="31" r="1.5"/><circle cx="51.6" cy="46" r="1.5"/><circle cx="51.6" cy="61" r="1.5"/><circle cx="51.6" cy="76" r="1.5"/>
+                  </g>
+                  <g fill="none" stroke="#000" stroke-opacity=".22" stroke-width=".9">
+                    <path d="M31.5 35 H44.5 V46.5 C44.5 47.6 43.6 48.5 42.5 48.5 H33.5 C32.4 48.5 31.5 47.6 31.5 46.5 Z"/>
+                    <path d="M31.2 35 H44.8 L44.2 39.2 H31.8 Z" fill="#000" fill-opacity=".08"/>
+                    <path d="M55.5 35 H68.5 V46.5 C68.5 47.6 67.6 48.5 66.5 48.5 H57.5 C56.4 48.5 55.5 47.6 55.5 46.5 Z"/>
+                    <path d="M55.2 35 H68.8 L68.2 39.2 H55.8 Z" fill="#000" fill-opacity=".08"/>
+                    <path d="M14.2 82.6 L23 82.8"/><path d="M85.8 82.6 L77 82.8"/>
+                    <path d="M26.4 50 C26.6 40 26 30 24.5 21"/><path d="M73.6 50 C73.4 40 74 30 75.5 21"/>
+                  </g>
+                  <g fill="none" stroke="#000" stroke-opacity=".08" stroke-width="1.6" stroke-linecap="round">
+                    <path d="M16 40 C19 50 19 62 18 74"/><path d="M84 44 C81 54 81 64 82 74"/><path d="M36 60 C40 66 41 74 40 84"/>
+                  </g>
+                </symbol>
+
+                <!-- trousers -->
+                <symbol id="fs-pants" viewBox="0 0 100 100">
+                  <path id="fs-pt-body" d="M29.5 5.5 H70.5 L72.4 14 C74.6 40 76.5 66 78.4 92.4 C78.5 93.6 77.6 94.6 76.4 94.6 H57.6 C56.6 94.6 55.8 93.8 55.7 92.8 L51.2 36 H48.8 L44.3 92.8 C44.2 93.8 43.4 94.6 42.4 94.6 H23.6 C22.4 94.6 21.5 93.6 21.6 92.4 C23.5 66 25.4 40 27.6 14 Z" fill="currentColor"/>
+                  <use href="#fs-pt-body" fill="url(#fs-side)"/>
+                  <path d="M29.5 5.5 H70.5 L71.4 12.4 H28.6 Z" fill="#000" fill-opacity=".16"/>
+                  <g fill="#000" fill-opacity=".2"><rect x="34" y="5" width="2.2" height="8.4" rx=".6"/><rect x="48.9" y="5" width="2.2" height="8.4" rx=".6"/><rect x="63.8" y="5" width="2.2" height="8.4" rx=".6"/></g>
+                  <circle cx="50" cy="9" r="1.3" fill="#d9cfbf" stroke="#000" stroke-opacity=".3" stroke-width=".4"/>
+                  <g fill="none" stroke="#000" stroke-opacity=".22" stroke-width=".9">
+                    <path d="M50 12.4 V30 C50 33 51.4 35 53.4 35.6"/>
+                    <path d="M28.6 13 C33 20 37.6 22.6 41.4 22.2"/><path d="M71.4 13 C67 20 62.4 22.6 58.6 22.2"/>
+                    <path d="M22 89.2 L44.6 89.4"/><path d="M55.4 89.4 L78 89.2"/>
+                  </g>
+                  <g fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1"><path d="M36.4 26 L33.2 94"/><path d="M63.6 26 L66.8 94"/></g>
+                  <g fill="none" stroke="#000" stroke-opacity=".07" stroke-width="1.5" stroke-linecap="round"><path d="M44 40 C46 48 46 56 45 64"/><path d="M57 70 C59 76 59 82 58 88"/></g>
+                </symbol>
+
+                <!-- sneaker -->
+                <symbol id="fs-shoe" viewBox="0 0 100 60">
+                  <path id="fs-sh-upper" d="M9 40 C8.4 31 11.4 23.6 18.2 21.6 C22 20.6 26.4 20.4 30.6 20.2 C37.6 19.9 42.4 22.4 46.8 26.2 C53.6 31.4 62.4 33.2 72.4 34.4 C83.6 35.8 91.2 38.4 93.6 43.4 L94 46 H8.6 Z" fill="currentColor"/>
+                  <use href="#fs-sh-upper" fill="url(#fs-top)"/>
+                  <path d="M72.4 34.4 C83.6 35.8 91.2 38.4 93.6 43.4 L94 46 H80.4 C79.4 41.4 76.6 37.4 72.4 34.4 Z" fill="#000" fill-opacity=".09"/>
+                  <path d="M9 40 C8.4 33 10.4 27.4 14.6 24.6 L20 46 H8.6 Z" fill="#000" fill-opacity=".12"/>
+                  <path d="M11.2 23.2 C10.6 21.4 11.4 19.8 13.4 19.6 L15.6 19.5 C16.1 20.6 16.1 21.8 15.6 22.6 Z" fill="currentColor" stroke="#000" stroke-opacity=".22" stroke-width=".5"/>
+                  <path d="M27 42.4 C35.4 32.6 50.4 31.4 62.6 37.6" fill="none" stroke="#1b3bb8" stroke-opacity=".75" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M12 42 C34 40.6 62 40.6 92 42.8" fill="none" stroke="#000" stroke-opacity=".2" stroke-width=".6" stroke-dasharray="1.4 1.8"/>
+                  <g stroke="#000" stroke-opacity=".5" stroke-width="1" stroke-linecap="round">
+                    <path d="M32 21.4 L37.4 23.6"/><path d="M37 21.8 L32.6 25.2"/>
+                    <path d="M38.6 23.4 L43.6 26.6"/><path d="M43.4 23.8 L39.2 27.6"/>
+                    <path d="M45 27.4 L49.6 30.6"/>
+                  </g>
+                  <g fill="#000" fill-opacity=".45"><circle cx="31" cy="24.2" r=".9"/><circle cx="37.6" cy="26.4" r=".9"/><circle cx="44" cy="29.4" r=".9"/></g>
+                  <path d="M6.6 45.2 H94.6 C96.6 45.2 97.2 47.4 96.6 49.4 L95.6 52.4 H9.2 C6.6 52.4 5.6 49.8 6 47.4 Z" fill="#f6f3ee"/>
+                  <path d="M7 48.6 H96" stroke="#000" stroke-opacity=".08" stroke-width=".8"/>
+                  <path d="M9.2 52.4 H95.6 C95.4 54.6 93.8 56 91.6 56 H12.6 C10.4 56 9.2 54.4 9.2 52.4 Z" fill="#2c2b29"/>
+                </symbol>
+              </defs>
+
+              <rect width="640" height="400" fill="#e2c3a7"/>
+
+              <!-- back phone: closet -->
+              <g transform="translate(150 62) rotate(-9)" filter="url(#fs-sh)">
+                <rect width="160" height="320" rx="26" fill="#1a1a1a"/>
+                <rect x="6" y="6" width="148" height="308" rx="21" fill="#f6f1ea"/>
+              </g>
+              <g transform="translate(150 62) rotate(-9)" font-family="Inter Tight, Helvetica">
+                <circle cx="80" cy="50" r="17" fill="#d8c2a8"/>
+                <circle cx="80" cy="45" r="6.5" fill="#b89474"/><path d="M68 62 C70 54 90 54 92 62 Z" fill="#b89474"/>
+                <text x="80" y="82" text-anchor="middle" font-size="9" font-weight="600" fill="#161616">My closet</text>
+                <text x="80" y="93" text-anchor="middle" font-size="7" fill="#8a877f">42 pieces · 9 outfits</text>
+                <g transform="translate(16 102)">
+                  <rect width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-tee" x="4" y="7" width="32" height="32" color="#f6f3ee"/>
+                  <rect x="44" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-jacket" x="48" y="7" width="32" height="34" color="#7a5c43"/>
+                  <rect x="88" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-pants" x="92" y="6" width="32" height="38" color="#2f3036"/>
+                  <rect y="56" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-shoe" x="3" y="70" width="34" height="21" color="#ffffff"/>
+                  <rect x="44" y="56" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-tee" x="48" y="63" width="32" height="32" color="#2b59ff"/>
+                  <rect x="88" y="56" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-pants" x="92" y="62" width="32" height="38" color="#cdb69c"/>
+                  <rect y="112" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-jacket" x="4" y="119" width="32" height="34" color="#4f6b52"/>
+                  <rect x="44" y="112" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-shoe" x="47" y="126" width="34" height="21" color="#2a2a2a"/>
+                  <rect x="88" y="112" width="40" height="50" rx="6" fill="#efe6da"/><use href="#fs-tee" x="92" y="119" width="32" height="32" color="#f2572b"/>
+                </g>
+              </g>
+
+              <!-- front phone: feed -->
+              <g transform="translate(300 34)" filter="url(#fs-sh)">
+                <rect width="176" height="340" rx="28" fill="#111"/>
+                <rect x="6" y="6" width="164" height="328" rx="23" fill="#fbf8f4"/>
+              </g>
+              <g transform="translate(300 34)" font-family="Inter Tight, Helvetica">
+                <rect x="64" y="14" width="48" height="12" rx="6" fill="#111"/>
+                <text x="20" y="24" font-size="9" font-weight="600" fill="#161616">9:41</text>
+                <text x="18" y="52" font-size="17" font-weight="600" fill="#161616" letter-spacing="-.02em">Fitspo</text>
+                <circle cx="152" cy="47" r="7" fill="none" stroke="#161616" stroke-width="1.6"/><line x1="157" y1="52" x2="161" y2="56" stroke="#161616" stroke-width="1.6"/>
+                <rect x="16" y="62" width="48" height="18" rx="9" fill="#161616"/><text x="40" y="74.5" font-size="8.5" fill="#fff" text-anchor="middle">For you</text>
+                <rect x="68" y="62" width="54" height="18" rx="9" fill="#efe7dc"/><text x="95" y="74.5" font-size="8.5" fill="#6b6962" text-anchor="middle">Streetwear</text>
+                <rect x="126" y="62" width="40" height="18" rx="9" fill="#efe7dc"/><text x="146" y="74.5" font-size="8.5" fill="#6b6962" text-anchor="middle">Minimal</text>
+                <g transform="translate(16 88)">
+                  <!-- card A: overshirt + trousers -->
+                  <rect width="70" height="114" rx="10" fill="#eadfcf"/>
+                  <use href="#fs-pants" x="13" y="50" width="44" height="56" color="#2f3036"/>
+                  <use href="#fs-jacket" x="6" y="4" width="58" height="56" color="#7a5c43"/>
+                  <!-- card B: tee + sneaker -->
+                  <rect y="120" width="70" height="82" rx="10" fill="#dfe6ff"/>
+                  <use href="#fs-tee" x="10" y="122" width="50" height="50" color="#f6f3ee"/>
+                  <use href="#fs-shoe" x="10" y="170" width="50" height="30" color="#ffffff"/>
+                  <!-- card C: tee + sneaker -->
+                  <rect x="76" width="68" height="80" rx="10" fill="#ffe1d3"/>
+                  <use href="#fs-tee" x="86" y="3" width="48" height="48" color="#f2572b"/>
+                  <use href="#fs-shoe" x="86" y="48" width="48" height="29" color="#2a2a2a"/>
+                  <!-- card D: overshirt + trousers -->
+                  <rect x="76" y="86" width="68" height="116" rx="10" fill="#e4eee4"/>
+                  <use href="#fs-pants" x="89" y="138" width="42" height="56" color="#cdb69c"/>
+                  <use href="#fs-jacket" x="82" y="90" width="56" height="54" color="#4f6b52"/>
+                  <path class="fs-heart" d="M62 8.5c-1.4-1.6-4-1.4-4 1.1 0 2 4 4.6 4 4.6s4-2.6 4-4.6c0-2.5-2.6-2.7-4-1.1z" fill="#ff3d6a"/>
+                  <path d="M136 94.5c-1.4-1.6-4-1.4-4 1.1 0 2 4 4.6 4 4.6s4-2.6 4-4.6c0-2.5-2.6-2.7-4-1.1z" fill="none" stroke="#161616" stroke-width="1.2"/>
+                </g>
+                <rect x="6" y="296" width="164" height="38" fill="#fbf8f4"/>
+                <line x1="6" y1="296" x2="170" y2="296" stroke="#efe7dc"/>
+                <rect x="28" y="308" width="12" height="12" rx="3" fill="#161616"/>
+                <g fill="none" stroke="#b3aca2" stroke-width="1.6"><circle cx="74" cy="314" r="6"/><rect x="104" y="308" width="12" height="12" rx="6"/><circle cx="148" cy="314" r="6"/></g>
+              </g>
+            </svg>
           </a>
-          <p class="tile__links"><a href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener">Code ↗</a></p>
+            <figcaption>Fig. 2.7 — Closet and outfit feed.</figcaption>
+          </figure>
         </article>
 
-        <article class="tile reveal">
-          <a href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener" class="tile__link">
-            <div class="tile__art art--fiber" aria-hidden="true">
-              <canvas class="hadamard" width="256" height="256"></canvas>
+        <!-- Fiber -->
+        <article class="work reveal" style="--swatch:#1b3bb8">
+          <div class="work__text">
+            <span class="work__meta">Research · 2022</span>
+            <h4>Fiber Imaging</h4>
+            <p>Seeing through optical fiber with linear algebra, at Fudan University.</p>
+            <dl class="spec"><div><dt>Where</dt><dd>Fudan University, with PhD researchers</dd></div><div><dt>Stack</dt><dd>Python, NumPy, SciPy, OpenCV</dd></div></dl>
+            <p class="work__links"><a href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener">+ Code ↗</a></p>
+          </div>
+          <figure class="work__fig">
+            <div class="work__art art--fiber fiber">
+              <div class="fiber__panels">
+                <figure><canvas class="fb-in" width="16" height="16" aria-label="Input image, draw to edit"></canvas><figcaption><b>01</b> Input <span>draw</span></figcaption></figure>
+                <span class="fiber__arrow" aria-hidden="true">→</span>
+                <figure><canvas class="fb-speckle" width="32" height="32" aria-hidden="true"></canvas><figcaption><b>02</b> After the fiber</figcaption></figure>
+                <span class="fiber__arrow" aria-hidden="true">→</span>
+                <figure><canvas class="fb-out" width="16" height="16" aria-hidden="true"></canvas><figcaption><b>03</b> Reconstructed</figcaption></figure>
+              </div>
+              <div class="fiber__controls">
+                <canvas class="fb-pattern" width="16" height="16" aria-hidden="true"></canvas>
+                <label class="fiber__slider">
+                  <span>Hadamard patterns <output class="fb-k">256</output> / 256</span>
+                  <input class="fb-range" type="range" min="0" max="256" value="256" />
+                </label>
+                <span class="fiber__fid">r = <output class="fb-r">—</output></span>
+                <div class="fiber__btns">
+                  <button type="button" data-preset="D">D</button>
+                  <button type="button" data-preset="L">L</button>
+                  <button type="button" data-preset="smile">☺</button>
+                  <button type="button" data-preset="clear">Clear</button>
+                  <button type="button" class="fb-play">Replay calibration</button>
+                </div>
+              </div>
             </div>
-            <div class="tile__caption">
-              <h3>Multimode Fiber Imaging</h3>
-              <p class="muted">Research · 2022</p>
-            </div>
-            <p class="tile__desc">Hadamard-basis calibration and image reconstruction through multimode optical fiber, built during my research internship at Fudan University.</p>
-          </a>
-          <p class="tile__links"><a href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener">Code ↗</a></p>
+            <figcaption>Fig. 2.8 — Interactive. Draw an input, then replay the calibration. Simulated with a random 1024 × 256 transmission matrix.</figcaption>
+          </figure>
         </article>
       </div>
 
@@ -251,77 +585,110 @@
         <div class="index__row index__row--head label muted">
           <span>Year</span><span>Project</span><span>Type</span><span>Stack</span><span></span>
         </div>
-        <a class="index__row" href="https://voyagetravel.app" target="_blank" rel="noopener"><span>2026</span><span>Voyage</span><span>SaaS, AI agent</span><span>React, Express, MongoDB, Claude API, Stripe</span><span>↗</span></a>
-        <div class="index__row"><span>2026</span><span>Tekky</span><span>Data platform</span><span>React, Express, Postgres, TensorFlow.js</span><span></span></div>
-        <div class="index__row"><span>2026</span><span>Yi Li</span><span>Voice assistant</span><span>Python, Claude API, TTS/STT</span><span></span></div>
-        <div class="index__row"><span>2026</span><span>Carmen Canvas MCP</span><span>MCP server</span><span>TypeScript, MCP, Canvas API</span><span></span></div>
-        <div class="index__row"><span>2026</span><span>Gaffer</span><span>Creator tools</span><span>Python</span><span class="muted">WIP</span></div>
-        <div class="index__row"><span>2026</span><span>Keep-Up</span><span>Social app</span><span>—</span><span class="muted">WIP</span></div>
+        <a class="index__row" href="https://voyagetravel.app" target="_blank" rel="noopener"><span>2026</span><span>Voyage</span><span>AI travel platform</span><span>React, Express, MongoDB, Claude API, Stripe</span><span>↗</span></a>
+        <div class="index__row"><span>2026</span><span>Keep-Up</span><span>Rivalry app</span><span>React, Express, Prisma, Postgres</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Gaffer</span><span>Personal assistant</span><span>FastAPI, PostgreSQL, pytest</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Tekky</span><span>Soccer platform</span><span>React, Express, Postgres, TensorFlow.js</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Yi Li</span><span>Voice assistant</span><span>Python, Claude API</span><span></span></div>
+        <div class="index__row"><span>2026</span><span>Carmen Canvas MCP</span><span>MCP server</span><span>TypeScript, MCP</span><span></span></div>
         <div class="index__row"><span>2026</span><span>StyleMatch</span><span>Fashion, personality</span><span>—</span><span class="muted">WIP</span></div>
         <a class="index__row" href="https://github.com/Dylanluo05/Fitspo" target="_blank" rel="noopener"><span>2026</span><span>Fitspo</span><span>iOS app</span><span>Swift</span><span>↗</span></a>
         <div class="index__row"><span>2025</span><span>FashionAI</span><span>AI wardrobe</span><span>JavaScript, Python</span><span></span></div>
         <div class="index__row"><span>2024</span><span>BuckeyeFit</span><span>Hack OHI/O 2024</span><span>Python, SQL, Gemini</span><span></span></div>
-        <div class="index__row"><span>2024</span><span>Pickup Central</span><span>Web app</span><span>Node, EJS, MongoDB, JWT, Docker</span><span></span></div>
-        <a class="index__row" href="https://github.com/Dylanluo05/Buckeye-Budgeting" target="_blank" rel="noopener"><span>2023</span><span>Buckeye Budgeting</span><span>Hack OHI/O 2023</span><span>Vue, Flask, Pinia, Cypress</span><span>↗</span></a>
+        <div class="index__row"><span>2024</span><span>Pickup Central</span><span>Web app</span><span>Node, EJS, MongoDB, Docker</span><span></span></div>
+        <a class="index__row" href="https://github.com/Dylanluo05/Buckeye-Budgeting" target="_blank" rel="noopener"><span>2023</span><span>Buckeye Budgeting</span><span>Hack OHI/O 2023</span><span>Vue, Flask</span><span>↗</span></a>
         <a class="index__row" href="https://github.com/Dylanluo05/DADY-Academy" target="_blank" rel="noopener"><span>2023</span><span>DADY Academy</span><span>STEM tools site</span><span>Jekyll, JavaScript</span><span>↗</span></a>
-        <a class="index__row" href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener"><span>2022</span><span>Multimode Fiber Imaging</span><span>Research</span><span>Python, OpenCV, NumPy</span><span>↗</span></a>
+        <a class="index__row" href="https://github.com/Dylanluo05/Fudan-University-Internship" target="_blank" rel="noopener"><span>2022</span><span>Fiber Imaging</span><span>Research</span><span>Python, OpenCV, NumPy</span><span>↗</span></a>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="section" id="about">
-      <div class="section__head">
-        <h2 class="label">About</h2>
+    <!-- ============ 03 On the pitch ============ -->
+    <section class="section" id="pitch">
+      <div class="section__side">
+        <span class="num">03</span>
+        <h2 class="label">On the pitch</h2>
       </div>
-      <div class="about">
-        <p class="about__lede reveal">
-          I like building the whole thing: the data model, the API, the interface, and lately
-          the agent that sits on top. My work ranges from release-gating test frameworks at a national lab
-          to a travel app with a Claude agent that rewrites your itinerary while you watch.
-        </p>
-        <div class="about__cols reveal">
-          <div>
-            <h3 class="label muted">Education</h3>
-            <p>The Ohio State University<br />B.S. Computer Science &amp; Engineering<br /><span class="muted">AI specialization · Business minor · 2027</span></p>
-            <p class="muted">National Buckeye Scholarship</p>
-          </div>
-          <div>
-            <h3 class="label muted">Languages</h3>
-            <p>TypeScript, JavaScript, Java, Python, SQL, C, C++, Bash, PowerShell</p>
-          </div>
-          <div>
-            <h3 class="label muted">Frameworks</h3>
-            <p>React, Node / Express, Spring Boot, JPA / JAX-RS, Playwright, PyTorch, TensorFlow</p>
-          </div>
-          <div>
-            <h3 class="label muted">Platforms</h3>
-            <p>AWS, Docker, Kubernetes, PostgreSQL, MongoDB, Claude API, MCP, Stripe, OAuth2 / JWT</p>
-          </div>
+      <div class="section__main">
+        <h3 class="headline reveal">Off the keyboard,<br /><span class="muted">on the pitch.</span></h3>
+
+        <div class="ig reveal">
+          <a class="ig__card" href="https://www.instagram.com/dluo47/" target="_blank" rel="noopener">
+            <span class="ig__avatar"><span>DL</span></span>
+            <span class="ig__who">
+              <b>@dluo47</b>
+              <small>Soccer skills, training and matchday content</small>
+            </span>
+            <span class="ig__follow">Follow ↗</span>
+          </a>
+          <p class="ig__note muted">Soccer is also why I built <a href="#projects">Tekky</a>.</p>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- ============ 04 About ============ -->
+    <section class="section" id="about">
+      <div class="section__side">
+        <span class="num">04</span>
+        <h2 class="label">About</h2>
+      </div>
+      <div class="section__main">
+        <h3 class="headline reveal">I build the whole thing,<br /><span class="muted">from data model to agent.</span></h3>
+        <div class="about__cols reveal">
+          <div>
+            <h4 class="label muted">Education</h4>
+            <p>Ohio State, B.S. CSE<br /><span class="muted">AI spec. · Business minor · 2027</span></p>
+          </div>
+          <div class="name">
+            <h4 class="label muted">Name</h4>
+            <p>Luo Hong Yi <span class="yi" lang="zh">毅</span></p>
+            <p class="muted">Yì means perseverance. It’s the character carved into the stone at the top of this page, where water keeps falling until it wears through: 滴水穿石.</p>
+          </div>
+          <div>
+            <h4 class="label muted">Focus</h4>
+            <p>Full-stack web<br />Agentic AI &amp; MCP<br />Test automation</p>
+          </div>
+        </div>
+        <div class="toolbox reveal">
+          <h4 class="label muted">Toolbox</h4>
+          <ul>
+            <li>TypeScript</li><li>Java</li><li>Python</li><li>SQL</li><li>C / C++</li><li>Swift</li>
+            <li>React</li><li>Node / Express</li><li>Spring Boot</li><li>Playwright</li><li>PyTorch</li><li>FastAPI</li>
+            <li>Postgres</li><li>MongoDB</li><li>AWS</li><li>Docker</li><li>Claude API</li><li>MCP</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 Contact ============ -->
     <section class="section contact" id="contact">
-      <div class="section__head">
+      <div class="section__side">
+        <span class="num">05</span>
         <h2 class="label">Contact</h2>
       </div>
-      <div class="contact__body reveal">
-        <p class="contact__big">
-          <a href="mailto:dylan.luo.777@gmail.com">dylan.luo.777@gmail.com</a>
-          <button class="copy" type="button" data-copy="dylan.luo.777@gmail.com">Copy</button>
-        </p>
-        <p class="contact__links">
-          <a href="https://www.linkedin.com/in/dylanluo05" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://github.com/Dylanluo05" target="_blank" rel="noopener">GitHub ↗</a>
-        </p>
+      <div class="section__main">
+        <h3 class="headline reveal">Let’s build<br /><span class="muted">something good.</span></h3>
+        <div class="contact__body reveal">
+          <p class="contact__big">
+            <a href="mailto:dylan.luo.777@gmail.com">dylan.luo.777@gmail.com</a>
+            <button class="copy" type="button" data-copy="dylan.luo.777@gmail.com">Copy</button>
+          </p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <span>© <span id="year">2026</span> Dylan Luo</span>
-    <span class="muted">Columbus, OH — <span id="clock">--:--</span></span>
+    <div class="footer__bar">
+      <span>Dylan Luo <span id="year">2026</span></span>
+      <a href="mailto:dylan.luo.777@gmail.com">+ Send me a message</a>
+      <span class="footer__links">
+        <a href="https://www.instagram.com/dluo47/" target="_blank" rel="noopener">+ Instagram</a>
+        <a href="https://www.linkedin.com/in/dylanluo05" target="_blank" rel="noopener">+ LinkedIn</a>
+        <a href="https://github.com/Dylanluo05" target="_blank" rel="noopener">+ GitHub</a>
+      </span>
+      <span class="muted">Columbus, OH — <span id="clock">--:--</span></span>
+    </div>
+    <p class="wordmark" aria-hidden="true">DYLAN LUO<span>.</span></p>
   </footer>
 
   <script src="script.js" defer></script>
